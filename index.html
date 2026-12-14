@@ -488,10 +488,11 @@ body.gr-ck3d.cockpit-1st #gr-itembar{bottom:calc(27% + 10px)!important}
   background:var(--cyan);transform:rotate(45deg);box-shadow:0 0 8px var(--cyan)}
 #route-status.alert{color:var(--amber-hi);border-left-color:var(--amber);background:linear-gradient(90deg,rgba(255,180,58,.2),transparent)}
 #route-status.alert::before{background:var(--amber);box-shadow:0 0 8px var(--amber);animation:annunBlink 1s steps(2) infinite}
-#coach-tip{position:absolute;left:50%;top:132px;transform:translateX(-50%);z-index:17;pointer-events:none;max-width:980px;
+#coach-tip{position:absolute;left:50%;bottom:9%;transform:translateX(-50%);z-index:17;pointer-events:none;max-width:980px;
   display:flex;align-items:center;gap:14px;padding:8px 26px 8px 8px;font:600 19px 'Rajdhani',sans-serif;letter-spacing:1px;color:#e6f4ff;text-align:left;white-space:nowrap;
   background:linear-gradient(90deg,rgba(6,14,30,.82),rgba(6,14,30,.72) 80%,transparent);
   border-left:2px solid rgba(127,255,212,.75);border-top:1px solid rgba(127,255,212,.3);border-bottom:1px solid rgba(127,255,212,.3);opacity:0;transition:opacity .35s}
+body.cockpit-1st #coach-tip{bottom:calc(35% + 8px)}   
 #coach-face{width:64px;height:64px;flex:none;object-fit:cover;border:1px solid rgba(127,255,212,.55);box-shadow:0 0 12px rgba(80,170,255,.35);background:#0a1424}
 #coach-tip .cw{display:flex;flex-direction:column;gap:3px}
 #coach-tip .cn{font:700 12px 'Chakra Petch','Rajdhani',sans-serif;letter-spacing:3px;color:#7fffd4}
